@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights & runs
+*.pt
+*.onnx
+*.engine
+runs/
+models/*.pt
+models/*.onnx
+
+# Data
+data/raw/*
+data/annotated/*
+data/processed/*
+!data/raw/.gitkeep
+!data/annotated/.gitkeep
+!data/processed/.gitkeep
+
+# Outputs
+outputs/logs/*
+outputs/alerts/*
+outputs/clips/*
+!outputs/logs/.gitkeep
+!outputs/alerts/.gitkeep
+!outputs/clips/.gitkeep
+
+# Environment
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

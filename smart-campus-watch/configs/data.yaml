@@ -1,0 +1,19 @@
+# Dataset configuration for YOLOv8 training
+# Update 'path' to your dataset root after running scripts/split_dataset.py
+
+path: ../data/processed
+train: train/images
+val: val/images
+test: test/images
+
+# Class names — customize based on your annotation labels
+names:
+  0: person
+  1: helmet
+  2: no_helmet
+  3: id_card
+  4: bag
+  5: vehicle
+
+# Number of classes
+nc: 6
